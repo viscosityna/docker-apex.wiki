@@ -158,6 +158,12 @@ $ sudo apt-get remove docker docker-engine docker.io
 3. Click on the **Download** link right next to where it says `Oracle Application Express 5.1.4 - All languages`.
 4. Upload the file `apex_5.1.4.zip` to your Virtual Machine.
 
+**NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
+
+```
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/M8radSy-NTaHRGLo5tFYuvnlGwykFP8FYP58L3J-GLI/n/zihiah/b/apex-workshop/o/apex_5.1.4.zip
+```
+
 ## 5. Get Oracle REST Data Services (ORDS) Software.
 
 1. Open in your browser http://www.oracle.com/technetwork/developer-tools/rest-data-services/downloads/index.html.
@@ -165,6 +171,13 @@ $ sudo apt-get remove docker docker-engine docker.io
 3. Locate version `Oracle REST Data Services 18.1.1`
 4. Click on the **Download** link right next to where it says `Oracle REST Data Services (8269e56d278f9bb87733a58d754a6f62)`.
 5. Upload the file `ords.18.1.1.95.1251.zip` to your Virtual Machine.
+
+**NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
+
+```
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/FivFILs1F8Q75QxZfa8MeL9HV0OmGznuc1GoFwPSQfM/n/zihiah/b/apex-workshop/o/ords.18.1.1.95.1251.zip
+```
+
 
 ## 6. Get Base Oracle Database Docker Image Files.
 

@@ -130,7 +130,7 @@ It’s OK if apt-get reports that none of these packages are installed.
 
 11. Execute `wget.sh`.
 
-	*Very important you force the execution of `wget.sh` through `bash` by executing the command as below:*
+	**Very important you force the execution of `wget.sh` through `bash` by executing the command as below. Also once you run the command it could appear that nothing is happening since the `wget.sh` command is downloading in the background, in order to monitor the download process you could open a second `ssh` connection to the VM and `tail -f` the log (See below under Second `ssh`)**
 
 	**Please note that the download process will take a couple minutes so be PATIENT 😄.**
 	

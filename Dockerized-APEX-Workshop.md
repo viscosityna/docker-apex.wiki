@@ -127,6 +127,7 @@ It’s OK if apt-get reports that none of these packages are installed.
 	```
 	$ chmod +x wget.sh
 	```
+
 11. Execute `wget.sh`.
 
 	*Very important you force the execution of `wget.sh` through `bash` by executing the command as below:*
@@ -136,6 +137,14 @@ It’s OK if apt-get reports that none of these packages are installed.
 	```
 	$ bash wget.sh
 	```
+
+       **Second `ssh` connection:**
+
+       The `wget.sh` command will create a file `wgetlog-<DATE AND TIME>.log` where it will log the progress of download.
+       
+       ```
+       tail -f wgetlog-<DATE AND TIME>.log
+       ```
 
 12. Rename the downloaded file `V839960-01.zip` to `linuxx64_12201_database.zip`.
 

@@ -453,7 +453,8 @@ $ sudo apt-get remove docker docker-engine docker.io
     ```
 
 # You are all set!! 
-## Open your browser and go to \<Virtual Machine Public IP>:8080/ords and use the follow information to login into the APEX Instance Admin Console and create your first APEX workspace.
+## Open your browser and go to \<Virtual Machine Public IP>:8080/ords 
+Use the follow information to login into the APEX Instance Admin Console and create your first APEX workspace.
 
 | Field         | Value         |
 | ------------- | ------------- |

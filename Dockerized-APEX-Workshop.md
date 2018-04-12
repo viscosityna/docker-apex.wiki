@@ -32,15 +32,13 @@ cd ~
 
 ### **We will be working with Ubuntu Xenial 16.04 (LTS).**
 
-Open in your browser the URL to [Get Docker CE for Ubntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
-
 ### Uninstall Old Versions.
 
 ```
 $ sudo apt-get remove docker docker-engine docker.io
 ```
 
-It’s OK if apt-get reports that none of these packages are installed.
+**It’s OK if apt-get reports that none of these packages are installed.**
 
 ### Install Using the Repository.
 

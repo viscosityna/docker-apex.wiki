@@ -76,11 +76,12 @@ It’s OK if apt-get reports that none of these packages are installed.
 
 	Output should be like below:
 
-	> pub   `4096R/0EBFCD88 2017-02-22`
-	>      Key fingerprint = `9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88`
-	> uid                  Docker Release (CE deb) <docker@docker.com>
-	> sub   `4096R/F273FCD8 2017-02-22`
-
+   ```
+   pub   4096R/0EBFCD88 2017-02-22
+          Key fingerprint = `9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88`
+   uid                  Docker Release (CE deb) <docker@docker.com>
+   sub   4096R/F273FCD8 2017-02-22
+   ```
 
 4. Set up the stable repository.
 

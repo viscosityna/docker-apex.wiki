@@ -1,4 +1,4 @@
-# Dockerized APEX Workshop - *OCI Resources Setup*
+# Dockerized APEX Workshop | *OCI Resources Setup*
 
 ## 1. Launch OCI Compute Instance (Virtual Machine)
 

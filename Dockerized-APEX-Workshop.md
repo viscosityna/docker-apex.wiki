@@ -314,6 +314,18 @@ It’s OK if apt-get reports that none of these packages are installed.
     ```
     <Container ID>
     ```
+    
+    *Below you can find a brief explanation of each parameter passed to `docker run`*
+
+    | Parameter     | Description   |
+    | ------------- | ------------- |
+    | -d           | Indicates the command `docker run` to run in  "deatached" mode, so it won't take over the command line prompt.
+    | --network     | Indicates into which `docker` network we want the container to run.
+    | --name   | The name of the container, we can use this name in any `docker` command to interact with it.
+    | -e ORACLE_PWD=<password>  | This let's us set an environment variable in the container before the startup routine starts. This is how we pass in the password we want for all Oracle users (SYSTEM, SYS, APEX_PUBLIC_USER, APEX_LISTENER, APEX_REST_PUBLIC_USER). **You can set it to anything you want, just make note of it because you will need this when running our `ords` container.**
+    | -p   | Lets us map a port inside the container to a port in our host VM
+    | -v   | Lets us mount a path in our host VM into a volume in our container. You ONLY can mount volumes that are exposed in the `docker` image.
+    | apex-db:latest   | This is the name of the image we built.
 
 4. Now let's monitor the container startup routine.
 
@@ -362,6 +374,23 @@ It’s OK if apt-get reports that none of these packages are installed.
     <Container ID>
     ```
 
+    *Below you can find a brief explanation of each parameter passed to docker run:*
+    
+    | Parameter     | Description   |
+    | ------------- | ------------- |
+    | -d          | Indicates the command `docker run` to run in  "deatached" mode, so it won't take over the command line prompt.
+    | --network     | Indicates into which `docker` network we want the container to run.
+    | --name   | The name of the container, we can use this name in any `docker` command to interact with it.
+    | -p   | Lets us map a port inside the container to a port in our host VM
+    | -v   | Lets us mount a path in our host VM into a volume in our container. You ONLY can mount volumes that are exposed in the `docker` image.
+    | ords:latest  | This is the name of the image we built.
+    | --db-host  | This is how we pass configuration to ORDS for the database's host. Since both our containers are running in the same `docker` network we can reference internally for them by the container name 😄.
+    | --db-port   | The port we mapped to our host VM for the `apex` container's `1521` port, most likely is `1521`.
+    | --db-service-name   | The service name for our database, for our workshop it will be always `ORCLPDB1`.
+    | --apex-pu-pass   | The password of the `APEX_PUBLIC_USER` database username, use the password provided when running the `apex` container in the parameter `-e ORACLE_PWD=<password>` most likely it would be `super_secret` if you didn't change the command in this guide.
+    | --apex-rest-pu-pass   | The password for the `APEX_REST_PULIC_USER` database username, use the password provided when running the `apex` container in the parameter `-e ORACLE_PWD=<password>` most likely it would be `super_secret` if you didn't change the command in this guide.
+   | --apex-listener-pass  | The password for the `APEX_LISTENER` database username, use the password provided when running the `apex` container in the parameter `-e ORACLE_PWD=<password>` most likely it would be `super_secret` if you didn't change the command in this guide.
+
 7. Now let's monitor the container startup routine.
 
     ```
@@ -378,5 +407,48 @@ It’s OK if apt-get reports that none of these packages are installed.
     ... 
     ```
 
+8. APEX is strict for his INTERNAL workspace ADMIN user's password, so we will have to do this one manually .... for now 😄.
+   
+    *On this step we will connect into the `apex` container via `sqlplus` and will invoke the execution of a `.sql` command that resides in a path also in the container.*
+
+   **NOTE:** Make sure you provide a password that at least has one UPPERCASE letter and one NUMBER and one special character for the `Admin's Password` prompt.
+
+   ```
+   $ docker exec -it apex sqlplus sys/super_secret@orclpdb1 as sysdba
+   ```
+   
+   Go through the prompts and provide values, when done providing information you can hit `Ctrl+D` or type in `quit` to exit the `sqlplus` session in the container and get back to your host terminal.
+
+   ```
+   
+   SQL*Plus: Release 12.2.0.1.0 Production on Thu Apr 12 13:24:32 2018
+
+   Copyright (c) 1982, 2016, Oracle.  All rights reserved.
+
+
+    Connected to:
+    Oracle Database 12c Standard Edition Release 12.2.0.1.0 - 64bit Production
+
+    SQL> @/opt/oracle/scripts/setup/apex/apxchpwd.sql
+    ================================================================================
+    This script can be used to change the password of an Application Express
+    instance administrator. If the user does not yet exist, a user record will be
+    created.
+    ================================================================================
+    Enter the administrator's username [ADMIN]
+    User "ADMIN" does not yet exist and will be created.
+    Enter ADMIN's email [ADMIN] email@domain.com
+    Enter ADMIN's password []
+    Created instance administrator ADMIN.
+
+    SQL>
+    ```
+
 # You are all set!! 
-## Open your browser and go to \<Virtual Machine Public IP>:8080/ords
+## Open your browser and go to \<Virtual Machine Public IP>:8080/ords and use the follow information to login into the APEX Instance Admin Console and create your first APEX workspace.
+
+| Field         | Value         |
+| ------------- | ------------- |
+| WORKSPACE     | INTERNAL      |
+| USER          | ADMIN         |
+| PASSWORD      | Your super secure password. |

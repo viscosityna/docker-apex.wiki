@@ -109,7 +109,7 @@ It’s OK if apt-get reports that none of these packages are installed.
 	sudo usermod -aG docker ubuntu
 	```
 
-	After your user to the `docker` unix group you will have to logout from the session and log back in.
+	**NOTE: After your user to the `docker` unix group you will have to logout from the session and log back in.**
 
 ## 3. Get Oracle Database software
 

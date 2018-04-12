@@ -13,7 +13,7 @@ cd ~
 
 ## 1. Adjust Swap Support in Docker for Ubuntu Hosts.
 
-1. With `sudo` edit the /etc/default/grub file. Add or edit the GRUB_CMDLINE_LINUX line to add the following two key-value pairs:
+1. With `sudo` edit the `/etc/default/grub` file. Add or edit the GRUB_CMDLINE_LINUX line to add the following two key-value pairs:
 
    ```
    GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"

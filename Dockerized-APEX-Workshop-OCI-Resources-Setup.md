@@ -31,10 +31,10 @@
 10. To allow all external traffic into port `8080`, to connect to APEX running through ORDS do the following steps: 
    * Change attribute `Source CIDR` to `0.0.0.0/0`.
    * Change attribute `Destination Port Range` to `8080`.
-10. To allow all external traffic into port `1521` to connect to the Oracle Database do the following steps: 
+11. To allow all external traffic into port `1521` to connect to the Oracle Database do the following steps: 
    * Change attribute `Source CIDR` to `0.0.0.0/0`.
    * Change attribute `Destination Port Range` to `1521`.
-11. Click on button `Save Security List Rules`.
+12. Click on button `Save Security List Rules`.
 
 ## 3. Connect to Compute Instance (Virtual Machine)
 

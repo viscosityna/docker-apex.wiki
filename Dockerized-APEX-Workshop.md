@@ -153,7 +153,7 @@ $ sudo apt-get remove docker docker-engine docker.io
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/linuxx64_12201_database.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/n--917neK4vHAX8vccdg-IkMmgRZ5Q77diIUIN6xHAk/n/vnasumner/b/apex-docker-files/o/linuxx64_12201_database.zip
 ```
 
 ## 4. Get Oracle Application Express (APEX) Software.

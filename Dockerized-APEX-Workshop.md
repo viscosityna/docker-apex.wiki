@@ -153,7 +153,7 @@ $ sudo apt-get remove docker docker-engine docker.io
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget linuxx64_12201_database.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/linuxx64_12201_database.zip
 ```
 
 ## 4. Get Oracle Application Express (APEX) Software.
@@ -166,7 +166,7 @@ wget linuxx64_12201_database.zip
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget apex_5.1.4.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/apex_5.1.4.zip
 ```
 
 ## 5. Get Oracle REST Data Services (ORDS) Software.
@@ -180,7 +180,7 @@ wget apex_5.1.4.zip
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget ords.18.1.1.95.1251.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/ords.18.1.1.95.1251.zip
 ```
 
 

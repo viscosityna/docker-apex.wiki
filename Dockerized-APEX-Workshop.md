@@ -180,7 +180,7 @@ wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/cltQhKsnYcTF-Zkb3iSTbD
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/ords.18.1.1.95.1251.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/TPtEJ4hKDK9DqHTKnZYbAtJEYlMev28x6izNnDWUHMY/n/vnasumner/b/apex-docker-files/o/ords.18.1.1.95.1251.zip
 ```
 
 

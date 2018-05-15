@@ -166,7 +166,7 @@ wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/n--917neK4vHAX8vccdg-I
 **NOTE:** *We know that the network might be sometimes slow so we temporary have made available the software via a public link and you can *wget* it directly from your VM.* 😄
 
 ```
-wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/d6IOw9_WO3NWU3LmMjJJI90dljpICF80mbvAN6LHBuM/n/vnasumner/b/apex-docker-files/o/apex_5.1.4.zip
+wget https://objectstorage.us-ashburn-1.oraclecloud.com/p/cltQhKsnYcTF-Zkb3iSTbD3xHhIF8YTgQPD0Odax06c/n/vnasumner/b/apex-docker-files/o/apex_5.1.4.zip
 ```
 
 ## 5. Get Oracle REST Data Services (ORDS) Software.
